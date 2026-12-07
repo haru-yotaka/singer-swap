@@ -1,5 +1,6 @@
 # singer-swap
 <br>
+▶アプリを開く<br>
 https://haru-yotaka.github.io/singer-swap/<br>
 <br>
 ust、ustxのシンガーを一括で変更します。<br>
